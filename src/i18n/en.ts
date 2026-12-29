@@ -1,0 +1,410 @@
+export const en = {
+  app: {
+    name: "Research Studio",
+    tagline: "Safe working copies",
+    newResearch: "New research",
+    noResearchYet: "No research projects yet. Create your first one to begin.",
+    openArchive: "Open archive folder",
+    connectGemini: "Connect Gemini account",
+    geminiConnected: "Gemini connected",
+    geminiReadyPill: "Gemini ready",
+    connectGeminiPill: "Connect Gemini",
+    openFolder: "Open folder",
+    backupZipTooltip: "Backup project (.zip + SHA-256)",
+    backupCreatedToast: "Project backup ZIP created with SHA-256 manifest.",
+    deleteProjectTooltip: "Delete working copy",
+    languageLabel: "Language",
+    langAutoHint: "Auto",
+    close: "Close",
+    cancel: "Cancel",
+    deleteBtn: "Delete",
+    backupFirstBtn: "Backup ZIP first",
+    create: "Create research",
+    back: "Back",
+    next: "Next",
+  },
+  tabs: {
+    documents: "Documents",
+    gemini: "Ask Gemini",
+    reviews: "Reviews & History",
+    publish: "Publish",
+  },
+  empty: {
+    title: "Create your first research project",
+    description:
+      "Import your Excel, Word, PDF, CSV, or TXT files: the app creates an isolated working copy without ever touching the originals, ready for your Google / Gemini account.",
+    createCta: "Create research",
+    connectCta: "Connect Gemini",
+  },
+  drag: {
+    title: "Drop your files here",
+    subtitle: "They will be copied into the project without touching the originals",
+    noProjectWarning: "Create or select a research project first before dropping files.",
+  },
+  files: {
+    bannerTitle: "Originals always protected:",
+    bannerBody:
+      "files you import or drop here are copied into the working folder without ever modifying the originals on your computer.",
+    heading: "Files in this project ({count})",
+    selectAll: "Select all",
+    deselectAll: "Deselect all",
+    goToGemini: "Go to Gemini ({count})",
+    importBtn: "Import files",
+    dropzoneTitle: "Drop your research files here",
+    dropzoneDescPrefix: "Supported: Excel",
+    dropzoneDescMid: "Word",
+    dropzoneDescEnd: "PDF, CSV, and TXT.",
+    pickFromComputer: "Choose files from computer",
+    previewBtn: "Preview",
+    openCopyBtn: "Open copy",
+    removeTitle: "Remove from working copy",
+    previewHeading: "Content preview",
+    previewPlaceholder:
+      "Click Preview on any document to inspect the text that will be sent to Gemini.",
+    previewError: "Unable to open preview: {error}",
+    wordsCount: "{count} words",
+    confirmRemove:
+      "Remove \"{name}\" from the working copy?\nThe original file on your computer will not be touched.",
+    removedToast: "File removed from the working copy.",
+    importedSuccess: "Imported {count} file(s) into the working copy (originals untouched).",
+    importedWithDupes:
+      "Imported {imported} file(s) ({duplicates} already present and skipped).",
+    onlyDupes: "File(s) already present in this project: {names}",
+    dialogTitle: "Choose files to copy into this research",
+    dialogFilterDocs: "Research documents",
+    dialogFilterAll: "All files",
+    status: {
+      ok: "Ready",
+      partial: "Partial",
+      manual_required: "Attach manually",
+      unsupported: "Original only",
+      failed: "Error",
+    },
+  },
+  gemini: {
+    noFilesTitle: "Add at least one document first",
+    noSelectedTitle: "No documents selected",
+    noFilesDesc:
+      "Import your research files (Excel, Word, PDF, CSV, or TXT) to prepare a prompt for Gemini.",
+    noSelectedDesc:
+      "Go back to the Documents tab and select the files you want to include.",
+    selectDocsBtn: "Select documents",
+    step1Title: "1. What analysis do you want?",
+    filesSelected: "{selected} / {total} files",
+    customizeShow: "Customize instructions (optional)",
+    customizeHide: "Hide instructions",
+    includeDraft: "Also include the latest saved draft",
+    step2Title: "2. Send to Gemini",
+    wordsLabel: "{count} words",
+    tokensLabel: "~{count} tokens",
+    attachManually: "Attach manually in Gemini:",
+    copyAllBtn: "Copy all",
+    openGeminiBtn: "Open Gemini",
+    exportMdBtn: "Export .md",
+    longTextWarning: "Long context: copy and send one part at a time",
+    partBtn: "Part {part}/{total}",
+    step3Title: "3. Save the answer",
+    reviewTitlePlaceholder: "Short title (e.g. {preset})",
+    reviewPastePlaceholder: "Paste Gemini's response here...",
+    latestDraftLabel: "Current draft",
+    saveReviewBtn: "Save to history",
+    copiedAllToast: "Copied instructions + {count} file(s). Paste into Gemini.",
+    copiedPartToast: "Copied Part {part} of {total}. Paste into Gemini.",
+    exportedToast: "Created .md file: drag it directly into Gemini.",
+    pasteRequiredWarning: "Paste Gemini's response first.",
+    sizeSmall: "Small — fits in a single message",
+    sizeMedium: "Medium — fits in a single message",
+    sizeLarge: "Large — split into {parts} parts or export .md",
+    roleLabel: "Reviewer role",
+    roles: {
+      general: "General reviewer",
+      safety_engineer: "Nuclear safety & risk engineer",
+      journal_referee: "IEEE / Journal referee",
+      statistical_auditor: "Statistical auditor",
+      concise_editor: "Concise editor",
+    },
+    suggestKbBtn: "Auto-suggest",
+    suggestKbToast: "Selected {count} relevant publication(s) from KB.",
+    suggestKbNone: "No matching publications found in KB.",
+    budgetLabel: "Context budget ({pct}% of 30k target)",
+    budgetTopFiles: "Largest files:",
+  },
+  reviews: {
+    emptyTitle: "No saved reviews yet",
+    emptyDesc:
+      "When you paste a response from Gemini, it will appear here with date and linked files.",
+    emptyCta: "Go to Ask Gemini",
+    latestBadge: "Current draft",
+    useAsDraftBtn: "Use as draft",
+    contentHeading: "Review content",
+    copyBtn: "Copy",
+    placeholder: "Select a review on the left to read it.",
+    confirmDelete: "Delete this saved review?",
+    deletedToast: "Review deleted.",
+    savedToast: "Response saved to project history.",
+    draftUpdatedToast: "Marked as the current reference draft.",
+    copiedToast: "Review text copied to clipboard.",
+    compareBtn: "Compare with previous",
+    diffSummary: "+{added} / -{removed} lines",
+    diffNumsRemoved: "Numbers removed:",
+    diffNumsAdded: "Numbers added:",
+  },
+  newProject: {
+    title: "New research",
+    nameLabel: "Name",
+    namePlaceholder: "e.g. 2025 Financials, Historical Research...",
+    descLabel: "Goal (optional)",
+    descPlaceholder: "Short note about what you want to verify or refine.",
+    nameRequired: "Enter a name for the research project first.",
+    createdToast: "New research created. Now import your documents.",
+    confirmDelete:
+      "Delete the working copy \"{name}\"?\nYour original files on disk will NOT be touched.",
+    deletedToast: "Working copy deleted.",
+  },
+  wizard: {
+    title: "Connect your Google / Gemini account",
+    subtitle: "No API key, no extra subscription: use your normal account.",
+    step1: "Check PC",
+    step2: "Google sign-in",
+    step3: "Verify",
+    privacyNote:
+      "This app never reads or stores your Google password. Sign-in happens safely in your own browser or in Antigravity.",
+    browserTitle: "Gemini in browser",
+    browserDesc: "Always available with your regular Google account",
+    badgeReady: "Ready",
+    agTitle: "Antigravity",
+    agInstalled: "Detected on this computer",
+    agMissing: "Not detected (optional)",
+    badgeInstalled: "Installed",
+    badgeOptional: "Optional",
+    docTitle: "Legacy .doc file support",
+    docMac: "Enabled via built-in macOS converter",
+    docLibre: "Enabled via LibreOffice",
+    docBasic: "Save .doc as .docx or attach originals directly in Gemini",
+    badgeEnabled: "Active",
+    badgeBasic: "Basic",
+    step2Intro1: "1.",
+    step2Text1:
+      "Open Gemini in your browser and sign in once with your Google account (it stays signed in):",
+    step2OpenBtn: "Open Gemini and sign in",
+    step2Intro2: "2.",
+    step2Text2: "Choose how you prefer to work day-to-day:",
+    modeClipboardTitle: "Fast copy & paste",
+    modeClipboardDesc: "Recommended: one click to copy, then paste into Gemini.",
+    modeExportTitle: "Attach .md file",
+    modeExportDesc: "Best for long research with many documents.",
+    modeAgTitle: "Folder in Antigravity",
+    modeAgDesc: "Open the whole research folder as a local workspace.",
+    step3Intro: "Run a quick 10-second check to confirm everything works:",
+    testPhrase:
+      "Hi Gemini, reply in one short sentence confirming you are ready to review my research documents.",
+    copyTestBtn: "Copy test phrase",
+    goGeminiBtn: "Open Gemini",
+    pasteTestLabel: "Paste Gemini's reply (optional)",
+    pasteTestPlaceholder: "Paste the short reply from Gemini here to confirm...",
+    saveWithoutTest: "Save without test",
+    confirmConnected: "Confirm connection",
+    alreadyVerified: "Already verified",
+    openedToast: "Gemini opened in browser: sign in with your Google account.",
+    testCopiedToast: "Test phrase copied. Paste it into Gemini.",
+    savedVerifiedToast: "Gemini account connected and verified.",
+    savedPrefsToast: "Preferences saved.",
+  },
+  kb: {
+    navLabel: "Knowledge Base",
+    title: "Personal Knowledge Base",
+    subtitle:
+      "Save past papers, books, and references once — reuse them across any project.",
+    searchPlaceholder: "Search title, author, year, venue, or abstract...",
+    importBibBtn: "Import .bib / .ris / .csv",
+    importFilesBtn: "Import PDF / DOC",
+    searchOnlineBtn: "Search online (OpenAlex)",
+    emptyTitle: "Your Knowledge Base is empty",
+    emptyDesc:
+      "Import a bibliography (.bib/.ris/.csv exported from Google Scholar, ResearchGate, or Zotero), add PDFs from your computer, or look up publications via OpenAlex.",
+    badgePdf: "Local file",
+    badgeCard: "Card only",
+    attachPdfBtn: "Attach PDF",
+    openLinkBtn: "Open link",
+    previewBtn: "Preview",
+    previewPlaceholder: "Select a publication to inspect its abstract or extracted text.",
+    confirmRemove: "Remove \"{title}\" from the Knowledge Base?",
+    removedToast: "Publication removed from Knowledge Base.",
+    attachedToast: "File attached and extracted into the Knowledge Base.",
+    importedToast: "Added {added} item(s) to the Knowledge Base.",
+    importedWithDupesToast: "Added {added} item(s) ({dupes} duplicates skipped).",
+    onlyDupesToast: "Already in Knowledge Base ({dupes} skipped).",
+    openAlexTitle: "Search publications online (OpenAlex)",
+    openAlexSubtitle: "Public academic catalog, no API key required.",
+    openAlexPlaceholder: "Author name (e.g. Jane Doe), title, or DOI...",
+    openAlexSearchBtn: "Search",
+    openAlexSearching: "Searching OpenAlex...",
+    openAlexEmpty: "No publications found for this query.",
+    openAlexAddBtn: "Add selected ({count})",
+    selectInGeminiTitle: "Past works from Knowledge Base (optional)",
+    selectInGeminiEmpty: "No KB items yet — add them from Knowledge Base.",
+    selectInGeminiSelected: "{count} selected",
+  },
+  publish: {
+    heading: "Prepare publication & verify",
+    subtitle:
+      "Deterministic checks on DOIs, URLs, and numbers, plus versioned HTML/PDF & BibTeX export.",
+    loadDraftBtn: "Load latest draft",
+    titleLabel: "Paper title",
+    titlePlaceholder: "e.g. Empirical Analysis of...",
+    authorsLabel: "Authors",
+    authorsPlaceholder: "e.g. Jane Doe, ...",
+    affiliationLabel: "Affiliation / Institution",
+    affiliationPlaceholder: "Optional",
+    keywordsLabel: "Keywords",
+    keywordsPlaceholder: "comma-separated",
+    abstractLabel: "Abstract",
+    abstractPlaceholder: "Concise summary of the paper...",
+    manuscriptLabel: "Manuscript (Markdown)",
+    manuscriptPlaceholder:
+      "Write or paste the final paper here. Use ## for headings, - for bullets, | col | for tables.",
+    verifyOnlineLabel: "Verify DOIs and URLs online (OpenAlex / HTTP)",
+    verifyBtn: "Run deterministic check",
+    verifying: "Checking...",
+    exportBtn: "Create version (HTML + .bib)",
+    exporting: "Exporting...",
+    statusPass: "Verified",
+    statusWarning: "Warnings",
+    statusFail: "Action required",
+    doisHeading: "DOIs checked ({count})",
+    urlsHeading: "URLs checked ({count})",
+    numericHeading: "Numeric & date grounding",
+    numericSummary: "{grounded} / {total} numbers found in source files",
+    ungroundedLabel: "Double-check against source files:",
+    noDois: "No DOIs detected.",
+    noUrls: "No external URLs detected.",
+    versionsHeading: "Archived versions",
+    versionsEmpty: "No published versions yet.",
+    openHtmlBtn: "Open HTML / Print PDF",
+    openPdfBtn: "Open PDF (Typst)",
+    templateLabel: "Template",
+    revealBtn: "Show files",
+    exportedToast: "Saved publication {version} with SHA-256 checksums.",
+    verifiedToast: "Verification completed.",
+    lintClean: "EN check: 0 issues",
+    lintIssues: "EN check: {count} issue(s)",
+    lintAutoFixBtn: "Auto-fix",
+    lintFixedToast: "Fixed typos, spacing, and repeated words.",
+    lintLine: "L{line}",
+    chartBtn: "SVG chart from table",
+    chartHeading: "Generated SVG chart",
+    provenanceHeading: "Provenance matrix",
+    blockedFailConfirm:
+      "Deterministic checks found failing items (broken DOI or URL). Export this version anyway?",
+  },
+  settings: {
+    navLabel: "Settings",
+    title: "Settings & Author Profile",
+    subtitle: "Set repetitive details once — auto-filled across Publish and Knowledge Base.",
+    profileHeading: "Default author profile",
+    authorLabel: "Default author name(s)",
+    authorPlaceholder: "e.g. Jane Doe",
+    affiliationLabel: "Default affiliation / institution",
+    affiliationPlaceholder: "e.g. Independent Researcher",
+    orcidLabel: "ORCID (optional)",
+    orcidPlaceholder: "0000-0000-0000-0000",
+    kbQueryLabel: "Default OpenAlex search query",
+    kbQueryPlaceholder: "e.g. Jane Doe",
+    prefsHeading: "Workspace & language",
+    autoLang: "Automatic (OS)",
+    modeLabel: "Preferred Gemini workflow",
+    saveBtn: "Save settings",
+    savedToast: "Settings saved.",
+    wizardBtn: "Open Gemini setup wizard",
+  },
+  errors: {
+    init: "Initialization error: {error}",
+    openProject: "Error opening project: {error}",
+    import: "Import error: {error}",
+    remove: "Removal error: {error}",
+    copy: "Copy error: {error}",
+    export: "Export error: {error}",
+    save: "Save error: {error}",
+    openFile: "Error opening file: {error}",
+    openFolder: "Unable to open folder: {error}",
+    openGemini: "Unable to open Gemini: {error}",
+    delete: "Delete error: {error}",
+    generic: "Error: {error}",
+  },
+  presets: {
+    adversarial_review: {
+      label: "Adversarial Review",
+      shortDesc: "Find errors, contradictions, and weak spots",
+      prompt: `Act as a rigorous, critical reviewer.
+Carefully examine the documents below and produce a structured analysis in English:
+
+1. Weaknesses and logical gaps: unsupported claims, unclear reasoning, or missing links.
+2. Contradictions across documents: numbers, dates, names, or conclusions that disagree (always cite the exact filename).
+3. Missing evidence: what data, sources, or checks are needed to make this solid.
+4. Main risks: ranked by severity (High / Medium / Low).
+5. Concrete fixes: what to change first.
+
+Never invent facts or numbers that do not appear in the documents.`,
+    },
+    refinement: {
+      label: "Refinement & Clarity",
+      shortDesc: "Make the writing clearer, sharper, and structured",
+      prompt: `Improve and reorganize the content of the working documents below into clear, rigorous, readable prose.
+
+Rules:
+- Preserve all original facts, dates, names, and numbers faithfully (invent nothing).
+- Remove repetition and ambiguous phrasing.
+- Use clear headings, bullet lists where helpful, and direct sentences.
+- At the end add a short "Items to double-check" section listing any unclear passages in the source files.`,
+    },
+    data_check: {
+      label: "Data & Table Check",
+      shortDesc: "Cross-check numbers, totals, dates, and files",
+      prompt: `Perform a thorough check of all numbers, dates, percentages, and tables in the documents below.
+
+Return:
+1. Consistency check: compare the same metrics across different files and flag discrepancies.
+2. Anomalies or suspicious values: outliers, blanks, inconsistent units, totals that do not add up.
+3. Verified summary table: only confirmed values with their source filename.
+4. Items to verify against the original files.`,
+    },
+    executive_summary: {
+      label: "Executive Summary",
+      shortDesc: "Short overview with key facts and next steps",
+      prompt: `Write a clear, concise executive summary based solely on the documents below.
+
+Structure:
+- At a glance (max 5 lines)
+- Key findings (bullet list citing the source file)
+- Open questions or uncertainties
+- Recommended next steps (3-5 concrete actions)`,
+    },
+    critical_questions: {
+      label: "Critical Questions",
+      shortDesc: "Prepare the toughest expert objections",
+      prompt: `Imagine you are an independent expert stress-testing this research.
+Ask the 10 toughest, most relevant questions you would put to the author based on the documents below.
+For each question state:
+- why it matters
+- which document or passage triggers it
+- what answer or evidence would resolve it.`,
+    },
+    ablation: {
+      label: "Ablation & Sensitivity",
+      shortDesc: "Test which conclusions break if an assumption fails",
+      prompt: `Perform an ablation and sensitivity check on the documents below.
+For each key assumption, input dataset, or parameter:
+1. State what happens to the main conclusion if that assumption is removed or varied by +/-20%.
+2. Classify robustness: Robust / Sensitive / Fragile.
+3. Highlight single-point-of-failure claims supported by only one unverified number or source.
+Never invent numbers not present in the documents.`,
+    },
+    custom: {
+      label: "Custom Prompt",
+      shortDesc: "Write your own request freely",
+      prompt: `Analyze the documents below and always cite the exact source filename whenever you reference a fact or number.`,
+    },
+  },
+};
+
+export type TranslationDict = typeof en;
